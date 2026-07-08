@@ -1,0 +1,65 @@
+﻿@model CrudMaquinas.Models.Maquina
+
+<h2>Eliminar Máquina</h2>
+
+<h4>¿Está seguro de eliminar este registro?</h4>
+
+<hr />
+
+<dl class="row">
+
+    <dt class="col-sm-3">
+        Código
+    </dt>
+
+    <dd class="col-sm-9">
+        @Model.Codigo
+    </dd>
+
+    <dt class="col-sm-3">
+        Nombre
+    </dt>
+
+    <dd class="col-sm-9">
+        @Model.Nombre
+    </dd>
+
+    <dt class="col-sm-3">
+        Marca
+    </dt>
+
+    <dd class="col-sm-9">
+        @Model.Marca
+    </dd>
+
+    <dt class="col-sm-3">
+        Modelo
+    </dt>
+
+    <dd class="col-sm-9">
+        @Model.Modelo
+    </dd>
+
+    <dt class="col-sm-3">
+        Serie
+    </dt>
+
+    <dd class="col-sm-9">
+        @Model.Serie
+    </dd>
+
+</dl>
+
+<form asp-action="Delete">
+
+    <input type="hidden" asp-for="Id" />
+
+    <button type="submit" class="btn btn-danger">
+        Eliminar
+    </button>
+
+    <a asp-action="Index" class="btn btn-secondary">
+        Cancelar
+    </a>
+
+</form>

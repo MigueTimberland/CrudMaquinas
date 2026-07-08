@@ -1,0 +1,57 @@
+﻿@model CrudMaquinas.Models.Maquina
+
+<h2>Detalle de la Máquina</h2>
+
+<hr />
+
+<table class="table table-bordered">
+
+    <tr>
+        <th>Código</th>
+        <td>@Model.Codigo</td>
+    </tr>
+
+    <tr>
+        <th>Nombre</th>
+        <td>@Model.Nombre</td>
+    </tr>
+
+    <tr>
+        <th>Marca</th>
+        <td>@Model.Marca</td>
+    </tr>
+
+    <tr>
+        <th>Modelo</th>
+        <td>@Model.Modelo</td>
+    </tr>
+
+    <tr>
+        <th>Serie</th>
+        <td>@Model.Serie</td>
+    </tr>
+
+    <tr>
+        <th>Estado</th>
+        <td>@Model.Estado</td>
+    </tr>
+
+    <tr>
+        <th>Ubicación</th>
+        <td>@Model.Ubicacion</td>
+    </tr>
+
+    <tr>
+        <th>Fecha Registro</th>
+        <td>@Model.FechaRegistro.ToString("dd/MM/yyyy HH:mm")</td>
+    </tr>
+
+</table>
+
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">
+    Editar
+</a>
+
+<a asp-action="Index" class="btn btn-secondary">
+    Regresar
+</a>

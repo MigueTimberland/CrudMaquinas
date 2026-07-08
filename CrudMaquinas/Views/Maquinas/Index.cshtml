@@ -1,0 +1,55 @@
+﻿@model IEnumerable<CrudMaquinas.Models.Maquina>
+
+@{
+    ViewData["Title"] = "Máquinas";
+}
+
+<h2>Listado de Máquinas</h2>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary">Nueva Máquina</a>
+</p>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Código</th>
+            <th>Nombre</th>
+            <th>Marca</th>
+            <th>Modelo</th>
+            <th>Serie</th>
+            <th>Estado</th>
+            <th>Ubicación</th>
+            <th>Fecha Registro</th>
+            <th width="220">Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Codigo</td>
+                <td>@item.Nombre</td>
+                <td>@item.Marca</td>
+                <td>@item.Modelo</td>
+                <td>@item.Serie</td>
+                <td>@item.Estado</td>
+                <td>@item.Ubicacion</td>
+                <td>@item.FechaRegistro.ToString("dd/MM/yyyy")</td>
+
+                <td>
+                    <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-warning btn-sm">Editar</a>
+
+                    <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-info btn-sm">Detalle</a>
+
+                    <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-danger btn-sm">Eliminar</a>
+                </td>
+
+            </tr>
+        }
+
+    </tbody>
+
+</table>
